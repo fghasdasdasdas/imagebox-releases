@@ -1,2 +1,2 @@
-# refboard-releases
-RefBoard installers and updates
+# imagebox-releases
+imagebox installers and updates
