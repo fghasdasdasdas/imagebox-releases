@@ -10,6 +10,8 @@ For imagebox 0.2.1 on Windows. imagebox is a free floating board on your desktop
 2. If Windows says "Windows protected your PC", choose **More info** → **Run anyway**. It appears because the installer has no code-signing certificate yet.
 3. You can install over an older version. Your images and boards stay where they are. Back up the library first (see section 9).
 
+**If Smart App Control blocks the installer:** Smart App Control is a Windows 11 protection that blocks apps that have no code-signing certificate and that Windows does not know yet. There is no **Run anyway** button in this case, and imagebox cannot be installed on that PC for now. To see whether it is on, open **Windows Security** → **App & browser control** → **Smart App Control**. We do not recommend turning it off to install imagebox, because it protects the whole PC.
+
 ## 2. Add images and videos
 
 - Drag files, or images from a web page, onto the board.
