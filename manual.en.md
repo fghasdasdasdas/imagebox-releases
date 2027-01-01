@@ -2,7 +2,7 @@
 
 # imagebox user manual
 
-For imagebox 0.2.1 on Windows. imagebox is a free floating board on your desktop for reference images, links and videos.
+For imagebox 0.2.2 on Windows. imagebox is a free floating board on your desktop for reference images, links and videos.
 
 ## 1. Install
 
@@ -11,6 +11,8 @@ For imagebox 0.2.1 on Windows. imagebox is a free floating board on your desktop
 3. You can install over an older version. Your images and boards stay where they are. Back up the library first (see section 9).
 
 **If Smart App Control blocks the installer:** Smart App Control is a Windows 11 protection that blocks apps that have no code-signing certificate and that Windows does not know yet. There is no **Run anyway** button in this case, and imagebox cannot be installed on that PC for now. To see whether it is on, open **Windows Security** → **App & browser control** → **Smart App Control**. We do not recommend turning it off to install imagebox, because it protects the whole PC.
+
+**Updates:** when a newer version is out, a window shows what is new and lets you choose **Update now**, **Later** or **Skip this version**. **Update now** saves the board, downloads and installs the update, then opens the app again. If it comes out while you are working, only a dot appears in the top bar: press it to open the window. To check yourself, use **Settings → About → Check for updates**.
 
 ## 2. Add images and videos
 
@@ -36,6 +38,22 @@ The limits are 100 MB for an image and 1 GB for a video. Video files can be MP4,
 Every command is in the right-click menu: adding files and links, undo, boards, view, window, settings and closing the app.
 
 The top bar has the board name, the background opacity slider, the pin to keep the window on top, and the buttons to minimize, maximize and close. Drag it to move the window. It is hidden until you point at the top edge of the window. To keep it visible, go to **Settings → General** and turn off **Hide the top bar until the pointer is at the top edge**.
+
+### Folders on the board
+
+Use folders to keep references for each subject apart and the board uncluttered. You can arrange things inside a folder just as on the main board, and put folders inside folders.
+
+- **Create:** right-click empty space and choose **New folder**, or select several items, right-click and choose **Put in new folder**.
+- **Put in:** drop items on the folder, from the board, the library, your files or a web page.
+- **Open:** double-click the folder. Anything you paste or add while inside goes into it.
+- **Go back:** click a name in the path at the top left.
+- **Take out:** while you drag, a folder icon shows at the bottom centre. Drop an item on it to move it up one level. You can also drop it on a name in the path, or right-click it and choose **Move out of folder**.
+- **Rename:** right-click the folder and choose **Rename**.
+- **Move to the library:** drag the folder onto **All** or a folder in the library panel, or right-click it and choose **Move to library…**. The library gets a folder of the same name with the images and subfolders in it. If one is there already, they are added to it. The folder leaves the board.
+- **Bring from the library:** drag a folder from the library panel onto the board, or right-click it there and choose **Put on the board**. The board gets the folder with everything in it, and the library keeps its own.
+- **Remove:** right-click the folder and choose **Remove folder**. Nothing is lost: its contents come back up to where the folder was.
+
+`Ctrl+Z` undoes all of these on the board. After a move to the library it brings the folder back to the board, and the one in the library stays. Otherwise folders on the board are separate from folders in the library: changing one doesn't change the other.
 
 ## 4. Videos
 
@@ -68,6 +86,12 @@ Press the arrow tab on the right edge of the board, or `Ctrl+B`, to open the lib
 
 Drag the left edge of the library to make it wider or narrower. Double-click the edge to go back to the normal width.
 
+Drag an image or video onto another one in the library and the two change places. While you drag, the other image already moves over, and a dashed frame shows where yours will land. **All** and the folders share this order. New images go on top, and `Ctrl+Z` does not undo a change of order.
+
+To select several, press the mouse button on an empty spot beside the images and drag a frame over them, or hold `Ctrl` or `Shift` and click. Then drag any one of them and they all go in where you drop them. Hold `Ctrl` or `Shift` while drawing the frame to add to the selection.
+
+Press `Delete` to delete every selected item from the library. The app asks first and names the boards that use them. Deleting also takes them off those boards, and `Ctrl+Z` can't bring them back.
+
 Use folders to sort your images and videos.
 
 - **Create:** press **New folder**, or right-click a folder and choose **New subfolder**. Type a name and press `Enter`.
@@ -78,7 +102,7 @@ Use folders to sort your images and videos.
 - **Hide the list:** press **Folders** above the list, and press it again to show it. imagebox remembers your choice.
 - **Delete:** right-click a folder and choose **Delete folder**. Images and videos are not deleted. Everything inside moves up one level; from a top-level folder, images go to **Unsorted**.
 
-An image can be in only one folder. To put it in several groups, use tags. Folders exist only inside imagebox and don't appear in File Explorer. `Ctrl+Z` does not undo folder changes.
+An image can be in only one folder. To put it in several groups, use tags. Folders exist only inside imagebox and don't appear in File Explorer. They are not the same as folders on the board (see section 3). `Ctrl+Z` does not undo folder changes.
 
 ## 7. Shortcuts
 
@@ -100,7 +124,7 @@ Change the keys in **Settings → Shortcuts**: click a key, then press the new o
 | Rotate right / left 90° | `R` / `Shift+R` |
 | Bring to front / Send to back | `]` / `[` |
 | Pop out to a window | `P` |
-| Remove from board | `Delete` |
+| Remove from board / delete what is selected in the library | `Delete` |
 | Play/pause a video | `K` |
 | Back / forward one frame | `,` / `.` |
 
@@ -108,7 +132,7 @@ Change the keys in **Settings → Shortcuts**: click a key, then press the new o
 
 ## 8. Internet use
 
-The app goes online by itself only to check for updates when it starts. You can turn that off in **Settings → General**. Downloading from links, using plugins and playing YouTube only happen when you ask for them.
+The app goes online by itself only to check for updates, when it starts and every 6 hours while it runs. You can turn that off in **Settings → General**. Downloading from links, using plugins and playing YouTube only happen when you ask for them.
 
 ## 9. Back up the library
 
